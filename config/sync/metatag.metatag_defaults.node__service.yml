@@ -1,0 +1,13 @@
+uuid: c709ebd3-7f91-42f4-8db5-63ef4033623d
+langcode: en
+status: true
+dependencies: {  }
+id: node__service
+label: 'Content: Service'
+tags:
+  title: '[node:title] | [site:name]'
+  description: '[node:field_seo_description]'
+  canonical_url: '[node:url]'
+  og_title: '[node:title] | [site:name]'
+  og_description: '[node:field_short_description]'
+  og_url: '[node:url]'

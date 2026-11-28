@@ -1,0 +1,13 @@
+uuid: 26533476-566e-45f3-bafa-520f2e787d53
+langcode: en
+status: true
+dependencies:
+  enforced:
+    module:
+      - gutenberg
+_core:
+  default_config_hash: znLJG9-UVJFK_hojHzWbtdVAuRABLM3Sfu46ZIpDRlU
+id: reusable_block
+label: Pattern
+revision: false
+description: 'Build your pattern on Gutenberg editor and re-use it everywhere.'

@@ -1,0 +1,19 @@
+uuid: 10a37c57-37ce-49b4-a4c0-f00f6f643346
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 1noCXlegCr5HFehQRF1ViXy1jhU1jZ_sNN99a8Sj5jo
+id: front
+label: 'Front page'
+tags:
+  canonical_url: '[site:url]'
+  shortlink: '[site:url]'
+  title: "Bruce's Web Services | Website Repairs, Maintenance & Drupal Support"
+  description: 'Independent website development, repairs, ongoing maintenance, and Drupal upgrades in Carrboro, Chapel Hill, Durham, Raleigh, and remotely.'
+  og_site_name: "Bruce's Web Services"
+  og_type: website
+  og_title: "Bruce's Web Services | Websites Made Practical"
+  og_description: 'Direct 1-on-1 website repairs ($75/hr baseline), monthly care plans, Drupal upgrades, and database-driven web applications.'
+  og_url: '[site:url]'
+  og_image: 'https://i.ytimg.com/vi/MbGjVVL6bd0/maxresdefault.jpg'

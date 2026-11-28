@@ -1,0 +1,23 @@
+uuid: 6b2850fe-781f-4631-b792-ba69d8fb488b
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.article
+  module:
+    - node
+id: article_pattern
+label: 'Article URL pattern'
+type: 'canonical_entities:node'
+pattern: '/articles/[node:title]'
+selection_criteria:
+  bc390213-d60d-4614-bbe1-a5dda862bcaf:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      article: article
+selection_logic: and
+weight: 0
+relationships: {  }

@@ -1,0 +1,23 @@
+uuid: 342d8ea1-82a4-4a72-a3b9-e20d0f5df964
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.project
+  module:
+    - node
+id: project_pattern
+label: 'Portfolio Project URL pattern'
+type: 'canonical_entities:node'
+pattern: '/projects/[node:title]'
+selection_criteria:
+  6612ba3f-0bf4-4c9e-b59a-004430720961:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      project: project
+selection_logic: and
+weight: 0
+relationships: {  }

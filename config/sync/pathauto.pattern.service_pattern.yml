@@ -1,0 +1,23 @@
+uuid: ea87f4bb-2b3b-44a3-9f98-79c6917cf98e
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.service
+  module:
+    - node
+id: service_pattern
+label: 'Service URL pattern'
+type: 'canonical_entities:node'
+pattern: '/services/[node:title]'
+selection_criteria:
+  bbbc9a9a-6316-4c38-a287-f1daf92b0f82:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      service: service
+selection_logic: and
+weight: 0
+relationships: {  }

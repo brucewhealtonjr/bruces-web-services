@@ -1,0 +1,27 @@
+uuid: 7c4ca4ec-0afb-4d5d-b0fb-3804c6d8da39
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.gutenberg
+  module:
+    - gutenberg
+  enforced:
+    module:
+      - gutenberg
+_core:
+  default_config_hash: Ps2fiF697dpNoeAEb2CiFQyCk23ylmuhEpuD-In8No8
+format: gutenberg
+editor: gutenberg
+settings:
+  plugin_settings:
+    editor__settings__plugin_settings__active_tab: edit-editor-settings-plugins-drupalimage
+  plugins: {  }
+image_upload:
+  status: true
+  scheme: public
+  directory: inline-images
+  max_size: null
+  max_dimensions:
+    width: null
+    height: null
