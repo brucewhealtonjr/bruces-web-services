@@ -1,0 +1,11 @@
+uuid: 26294948-e391-4b11-86bf-21ec105e8823
+langcode: en
+status: true
+dependencies: {  }
+name: 'Basic page'
+type: page
+description: 'Use basic pages for static content such as Services, Projects, and About.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

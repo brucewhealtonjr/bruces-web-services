@@ -1,0 +1,24 @@
+# Composer & Drupal core/contrib dependencies
+/vendor/
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+/web/libraries/
+/drush/Commands/contrib/
+
+# Drupal runtime files & environment-specific settings
+/web/sites/*/files/
+/web/sites/*/settings*.php
+/web/sites/*/services*.yml
+!/web/sites/default/default.settings.php
+!/web/sites/default/default.services.yml
+
+# Local DDEV generated files & database dumps
+/.ddev/.gitignore
+/.ddev/db_snapshots/
+/.ddev/mutagen/
+/.ddev/import-db/
+*.sql
+*.sql.gz
+.DS_Store

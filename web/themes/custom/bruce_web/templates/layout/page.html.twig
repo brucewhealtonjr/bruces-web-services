@@ -1,0 +1,60 @@
+{# Inner page template for Bruce Web Services #}
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a class="brand" href="{{ path('<front>') }}" aria-label="Bruce's Web Services, homepage">
+      <span class="brand-icon" aria-hidden="true">BWS</span>
+      <span>
+        <span class="brand-name">Bruce's Web Services</span><br>
+        <span class="brand-descriptor">Websites made practical</span>
+      </span>
+    </a>
+    <nav class="primary-nav" aria-label="Main navigation">
+      {{ page.primary_menu }}
+    </nav>
+  </div>
+</header>
+
+{% if page.highlighted %}
+  <div class="container drupal-messages">
+    {{ page.highlighted }}
+  </div>
+{% endif %}
+
+<main id="main-content" role="main">
+  <div class="main-content">
+    <div class="container">
+      {{ page.content }}
+    </div>
+  </div>
+</main>
+
+<section class="contact-band" aria-labelledby="footer-cta-title">
+  <div class="container contact-box">
+    <div>
+      <p class="eyebrow">Let's discuss your project</p>
+      <h2 id="footer-cta-title">Have a website in mind—or one that needs help?</h2>
+      <p>Tell me a little about your business or project, the website you have (if any), and what you'd like to improve. Plain English—no technical jargon required.</p>
+    </div>
+    <div class="contact-card">
+      <h3>Reach out directly.</h3>
+      <p>Use the online contact form to send a message straight to Bruce—no technical jargon needed.</p>
+      <a class="button button-primary" href="/contact">Open the contact form <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-inner">
+    <span>© {{ "now"|date("Y") }} Bruce Whealton · Bruce's Web Services</span>
+    <div class="footer-links">
+      <a href="/services">Services &amp; Hosting</a>
+      <a href="/articles">Articles &amp; Guides</a>
+      <a href="/projects">Recent Work</a>
+      <a href="/about">About Bruce</a>
+      <a href="/contact">Contact</a>
+      <a href="https://brucewhealton.com/creative-writing/">Creative Writing</a>
+    </div>
+  </div>
+</footer>

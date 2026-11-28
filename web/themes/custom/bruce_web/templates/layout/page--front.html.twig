@@ -1,0 +1,218 @@
+{# Front page template for Bruce Web Services — Top 16:9 Video + Dynamic Content #}
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a class="brand" href="{{ path('<front>') }}" aria-label="Bruce's Web Services, homepage">
+      <span class="brand-icon" aria-hidden="true">BWS</span>
+      <span>
+        <span class="brand-name">Bruce's Web Services</span><br>
+        <span class="brand-descriptor">Websites made practical</span>
+      </span>
+    </a>
+    <nav class="primary-nav" aria-label="Main navigation">
+      {{ page.primary_menu }}
+    </nav>
+  </div>
+</header>
+
+{% if page.highlighted %}
+  <div class="container drupal-messages">
+    {{ page.highlighted }}
+  </div>
+{% endif %}
+
+<main id="main-content" role="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-centered">
+      <h1 id="hero-title" class="sr-only">Meet Bruce — Developer &amp; Designer for Bruce's Web Services</h1>
+
+      <div class="video-showcase" aria-label="Introduction video from Bruce Whealton">
+        <div class="video-top">
+          <span class="video-badge">Meet Bruce · Intro Video</span>
+          <span class="video-duration">16:9 Widescreen · ~1 min</span>
+        </div>
+
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/MbGjVVL6bd0?rel=0"
+            title="Meet Bruce — Developer and Designer for Bruce's Web Services"
+            loading="eager"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <div class="preview-strip">
+          <div class="preview-item"><span class="preview-check" aria-hidden="true">✓</span> Plain-English 1-on-1 help — no jargon</div>
+          <div class="preview-item"><span class="preview-check" aria-hidden="true">✓</span> Blogs, business sites &amp; custom web apps</div>
+          <div class="preview-item"><span class="preview-check" aria-hidden="true">✓</span> Easy to update yourself — or I handle it</div>
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <a class="button button-primary" href="/contact">Let's talk about your website <span aria-hidden="true">→</span></a>
+        <a class="button button-outline" href="#recent-work">Read about my recent work <span aria-hidden="true">↓</span></a>
+      </div>
+      <p class="hero-note">Personal blogs · Business websites · Site fixes · Software upgrades · TNG genealogy &amp; CMS · Hosting from $8.99/mo</p>
+    </div>
+  </section>
+
+  <div class="proof-strip">
+    <div class="container proof-inner">
+      <div>
+        <strong>Real experience with real websites.</strong>
+        <p>Building new sites, keeping established websites secure as software advances, and creating database-driven web applications.</p>
+      </div>
+      <span class="proof-pill">✓ Powered by Drupal 11</span>
+    </div>
+  </div>
+
+  <section class="content-section" id="services">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">What I can help with</p>
+        <h2>The website help you need, without services you don't.</h2>
+        <p>Whether you're starting from scratch or improving an existing site, we focus on clear, practical changes that help your visitors.</p>
+      </div>
+      <div class="grid-4">
+        <article class="card">
+          <div>
+            <span class="card-number">01</span>
+            <h3>New website design</h3>
+            <p>Clean, mobile-friendly websites that explain your business or project clearly and make it easy for visitors to reach you.</p>
+          </div>
+          <a href="/services">Explore services →</a>
+        </article>
+        <article class="card">
+          <div>
+            <span class="card-number">02</span>
+            <h3>Website fixes &amp; refreshes</h3>
+            <p>Help with broken pages, awkward layouts, navigation, images, and older sites that need a fresh look.</p>
+          </div>
+          <a href="/services">Explore services →</a>
+        </article>
+        <article class="card">
+          <div>
+            <span class="card-number">03</span>
+            <h3>Drupal, CMS &amp; web apps</h3>
+            <p>Software upgrades, content structure, TNG genealogy setups, and training so you can publish updates yourself.</p>
+          </div>
+          <a href="/articles">Read guides →</a>
+        </article>
+        <article class="card">
+          <div>
+            <span class="card-number">04</span>
+            <h3>Hosting &amp; ongoing care</h3>
+            <p>Starter hosting from $8.99/month for eligible sites, plus separate maintenance plans for dynamic websites.</p>
+          </div>
+          <a href="/services#hosting">View hosting →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section cms-band" id="cms">
+    <div class="container cms-layout">
+      <div>
+        <p class="eyebrow">The right tool for the job</p>
+        <h2>What is a CMS—and do you actually need one?</h2>
+        <p style="color: var(--muted); font-size: 1.03rem;">A <strong>content management system (CMS)</strong> lets you publish articles, videos, and new pages without writing code. Similarly, a <strong>database-driven web application</strong>—like a genealogy site built with TNG—lets a site grow from dozens of names to thousands of people and family records automatically.</p>
+        <p style="color: var(--muted); font-size: 1.03rem;">Not every site needs that complexity. I'll help you choose the simplest setup that fits your goals.</p>
+      </div>
+      <div class="choices">
+        <div class="choice">
+          <span class="choice-icon" aria-hidden="true">▤</span>
+          <div><h3>A simple static website</h3><p>Fast, reliable, and low-maintenance when your information changes only occasionally.</p></div>
+        </div>
+        <div class="choice">
+          <span class="choice-icon" aria-hidden="true">▦</span>
+          <div><h3>A content-managed website (Drupal &amp; CMS)</h3><p>Ideal when you publish articles, tutorials, or videos regularly and want to edit pages yourself.</p></div>
+        </div>
+        <div class="choice">
+          <span class="choice-icon" aria-hidden="true">◈</span>
+          <div><h3>A database-driven web application</h3><p>Built for growing collections like genealogy trees (TNG), book lists, or searchable directories.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section alt" id="recent-work">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Recent work &amp; examples</p>
+        <h2>Hands-on work, not just promises.</h2>
+        <p>From keeping established websites running smoothly as software advances to building publishing sites and database-driven web applications.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card card-sky">
+          <div>
+            <span class="card-tag">Independent publishing website</span>
+            <h3>Creative Writing by Bruce Whealton</h3>
+            <p>Built and maintain my own content-rich publishing site featuring books, poetry, and ongoing writing—kept current as web software advances.</p>
+          </div>
+          <a href="https://brucewhealton.com/creative-writing/">Visit the writing site ↗</a>
+        </article>
+        <article class="card card-sky">
+          <div>
+            <span class="card-tag">Ongoing care · Keeping software current</span>
+            <h3>Top Ten Books — Maintenance &amp; Upgrades</h3>
+            <p>Maintain an established curated book-list site and guide it through major underlying software upgrades (including Drupal 10 to 11) so it stays secure and reliable.</p>
+          </div>
+          <span class="card-meta">More details available upon request</span>
+        </article>
+        <article class="card card-sky">
+          <div>
+            <span class="card-tag">Database-driven web application · TNG</span>
+            <h3>Genealogy Website (TNG Software)</h3>
+            <p>Built with The Next Generation of Genealogy Sitebuilding (TNG), showing how a structured web app scales cleanly as names and family records grow.</p>
+          </div>
+          <span class="card-meta">Live site coming very soon</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section" id="latest-articles">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Learn &amp; explore</p>
+        <h2>Latest articles, guides &amp; videos</h2>
+        <p>Plain-English guides to help you understand websites, content management systems, and practical web tools.</p>
+      </div>
+      {{ page.content }}
+      <p style="margin-top: 20px;"><a class="button button-outline" href="/articles">Browse all articles &amp; guides →</a></p>
+    </div>
+  </section>
+
+  <section class="contact-band" aria-labelledby="home-cta-title">
+    <div class="container contact-box">
+      <div>
+        <p class="eyebrow">Let's discuss your project</p>
+        <h2 id="home-cta-title">Have a website in mind—or one that needs help?</h2>
+        <p>Tell me a little about your business or project, the website you have (if any), and what you'd like to improve. You don't need to know the technical terminology.</p>
+      </div>
+      <div class="contact-card">
+        <h3>Start the conversation.</h3>
+        <p>Send a message through the online contact form and I will reply directly.</p>
+        <a class="button button-primary" href="/contact">Open the contact form <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-inner">
+    <span>© {{ "now"|date("Y") }} Bruce Whealton · Bruce's Web Services</span>
+    <div class="footer-links">
+      <a href="/services">Services &amp; Hosting</a>
+      <a href="/articles">Articles &amp; Guides</a>
+      <a href="/projects">Recent Work</a>
+      <a href="/about">About Bruce</a>
+      <a href="/contact">Contact</a>
+      <a href="https://brucewhealton.com/web-services/">Static Overview</a>
+      <a href="https://brucewhealton.com/creative-writing/">Creative Writing</a>
+    </div>
+  </div>
+</footer>

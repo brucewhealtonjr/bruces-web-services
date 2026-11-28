@@ -1,0 +1,15 @@
+_core:
+  default_config_hash: ijfbzDTN4CbE7Sr-6ubWzy_t1vH4OtU1doNCLssVz-4
+langcode: en
+uuid: 54808f17-4f86-481c-aef1-1890ac5a77ab
+name: "Bruce's Web Services"
+mail: brucewhealton@outlook.com
+slogan: 'Websites made practical'
+page:
+  403: ''
+  404: ''
+  front: /node
+admin_compact_mode: false
+weight_select_max: 100
+default_langcode: en
+mail_notification: null

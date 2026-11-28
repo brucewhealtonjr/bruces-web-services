@@ -1,0 +1,12 @@
+uuid: cccd6264-9bc0-44cf-8998-cc1c1d9cf801
+langcode: en
+status: true
+dependencies: {  }
+id: feedback
+label: "Contact Bruce's Web Services"
+recipients:
+  - brucewhealton@outlook.com
+reply: ''
+weight: 0
+message: 'Thank you for your message! Bruce will reply as soon as possible.'
+redirect: null

@@ -1,0 +1,11 @@
+uuid: 66395abb-00f0-4d3e-9d93-f6d4b7d1e85a
+langcode: en
+status: true
+dependencies: {  }
+name: Project
+type: project
+description: 'Portfolio projects and examples displayed in teaser format on /projects.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

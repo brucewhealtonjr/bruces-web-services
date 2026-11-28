@@ -1,0 +1,20 @@
+uuid: 9c08c7aa-644a-4d16-a695-f0990aa52079
+langcode: en
+status: true
+dependencies:
+  theme:
+    - bruce_web
+id: bruce_web_tabs
+theme: bruce_web
+region: highlighted
+weight: 5
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }
