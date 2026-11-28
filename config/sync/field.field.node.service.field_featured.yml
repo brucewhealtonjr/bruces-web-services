@@ -1,0 +1,21 @@
+uuid: 5402b41b-838c-4a58-ba7d-15b181845a12
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_featured
+    - node.type.service
+id: node.service.field_featured
+field_name: field_featured
+entity_type: node
+bundle: service
+label: 'Featured service'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Featured
+  off_label: Standard
+field_type: boolean

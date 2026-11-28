@@ -1,0 +1,58 @@
+uuid: 4b69cd32-4ca4-4281-a138-564a3db7e1ce
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.service.body
+    - field.field.node.service.field_display_order
+    - field.field.node.service.field_featured
+    - field.field.node.service.field_featured_image
+    - field.field.node.service.field_featured_video
+    - field.field.node.service.field_pricing_details
+    - field.field.node.service.field_related_articles
+    - field.field.node.service.field_related_projects
+    - field.field.node.service.field_related_services
+    - field.field.node.service.field_seo_description
+    - field.field.node.service.field_short_description
+    - field.field.node.service.field_starting_price
+    - node.type.service
+  module:
+    - user
+id: node.service.teaser
+targetEntityType: node
+bundle: service
+mode: teaser
+content:
+  field_short_description:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_starting_price:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  body: true
+  field_display_order: true
+  field_featured: true
+  field_featured_image: true
+  field_featured_video: true
+  field_pricing_details: true
+  field_related_articles: true
+  field_related_projects: true
+  field_related_services: true
+  field_seo_description: true

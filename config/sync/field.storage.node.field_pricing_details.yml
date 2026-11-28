@@ -1,0 +1,19 @@
+uuid: f190d11a-38b5-4ad0-af21-74669a7de8c5
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_pricing_details
+field_name: field_pricing_details
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

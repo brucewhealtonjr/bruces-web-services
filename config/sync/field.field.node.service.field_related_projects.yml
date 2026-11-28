@@ -1,0 +1,24 @@
+uuid: bbe0964c-6f10-40a6-bffd-2a5f67492e8c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_related_projects
+    - node.type.project
+    - node.type.service
+id: node.service.field_related_projects
+field_name: field_related_projects
+entity_type: node
+bundle: service
+label: 'Related portfolio projects'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      project: project
+field_type: entity_reference

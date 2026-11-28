@@ -1,0 +1,19 @@
+uuid: 7a058db6-1f3e-4d96-b3b0-e4189fa91f85
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_short_description
+field_name: field_short_description
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

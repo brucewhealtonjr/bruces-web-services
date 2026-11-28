@@ -1,0 +1,35 @@
+{# Service node template (full & teaser) for Bruce's Web Services #}
+<article{{ attributes.addClass(view_mode == 'full' ? 'article-surface service-detail' : 'node-teaser service-teaser') }}>
+  {{ title_prefix }}
+  {% if content.field_starting_price|render|striptags|trim %}
+    <div class="price-badge">{{ content.field_starting_price }}</div>
+  {% endif %}
+  {% if not page %}
+    <h2{{ title_attributes }}>
+      <a href="{{ url }}" rel="bookmark">{{ label }}</a>
+    </h2>
+  {% endif %}
+  {{ title_suffix }}
+
+  {% if view_mode == 'full' %}
+    {% if content.field_short_description|render|striptags|trim %}
+      <div class="service-lead">{{ content.field_short_description }}</div>
+    {% endif %}
+    <div{{ content_attributes.addClass('node__content') }}>
+      {{ content.field_featured_video }}
+      {{ content.field_featured_image }}
+      {{ content.body }}
+    </div>
+    <div class="service-extra">
+      {{ content.field_pricing_details }}
+      {{ content.field_related_projects }}
+      {{ content.field_related_articles }}
+      {{ content.field_related_services }}
+    </div>
+  {% else %}
+    <div{{ content_attributes.addClass('node__content') }}>
+      {{ content.field_short_description }}
+      <p style="margin-top: 12px; margin-bottom: 0;"><a href="{{ url }}" style="font-weight: 750;">View service details →</a></p>
+    </div>
+  {% endif %}
+</article>

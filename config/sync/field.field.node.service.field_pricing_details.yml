@@ -1,0 +1,19 @@
+uuid: 34874dd0-c934-4f50-a9cd-b63b38cfceec
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_pricing_details
+    - node.type.service
+id: node.service.field_pricing_details
+field_name: field_pricing_details
+entity_type: node
+bundle: service
+label: 'Pricing description and model'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long
