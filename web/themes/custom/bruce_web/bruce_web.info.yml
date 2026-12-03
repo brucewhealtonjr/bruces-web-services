@@ -12,4 +12,5 @@ regions:
   hero: 'Homepage Hero'
   content: Content
   sidebar: Sidebar
+  share: 'Page sharing'
   footer: Footer

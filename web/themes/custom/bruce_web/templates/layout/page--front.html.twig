@@ -24,38 +24,29 @@
 
 <main id="main-content" role="main">
   <section class="hero" aria-labelledby="hero-title">
-    <div class="container hero-centered">
-      <h1 id="hero-title" class="sr-only">Meet Bruce — Developer &amp; Designer for Bruce's Web Services</h1>
+    <div class="container hero-layout">
+      <div class="hero-copy">
+        <h1 id="hero-title">Have a website that needs fixing?</h1>
+        <p>I help with broken features, content updates, and mobile layout issues. Small jobs are welcome.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="{{ path('contact.site_page') }}">Tell me about your website <span aria-hidden="true">→</span></a>
+          <a class="hero-work-link" href="#recent-work">See my recent work</a>
+        </div>
+      </div>
 
-      <div class="video-showcase" aria-label="Introduction video from Bruce Whealton">
+      <div class="video-showcase">
         <div class="video-top">
-          <span class="video-badge">Meet Bruce · Intro Video</span>
-          <span class="video-duration">16:9 Widescreen · ~1 min</span>
+          <span class="video-label">Watch the overview</span>
+          <span class="video-duration">1:22</span>
         </div>
-
         <div class="video-frame">
-          <iframe
-            src="https://www.youtube-nocookie.com/embed/MbGjVVL6bd0?rel=0"
-            title="Meet Bruce — Developer and Designer for Bruce's Web Services"
-            loading="eager"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="preview-strip">
-          <div class="preview-item"><span class="preview-check" aria-hidden="true">✓</span> Plain-English 1-on-1 help — no jargon</div>
-          <div class="preview-item"><span class="preview-check" aria-hidden="true">✓</span> Blogs, business sites &amp; custom web apps</div>
-          <div class="preview-item"><span class="preview-check" aria-hidden="true">✓</span> Easy to update yourself — or I handle it</div>
+          {% include '@bruce_web/components/youtube-embed.html.twig' with {
+            video_id: '_Jtk7Agi9B8',
+            video_title: 'Have a Website That Needs Fixing? | Bruce’s Web Services',
+            video_loading: 'eager',
+          } only %}
         </div>
       </div>
-
-      <div class="hero-actions">
-        <a class="button button-primary" href="/contact">Let's talk about your website <span aria-hidden="true">→</span></a>
-        <a class="button button-outline" href="#recent-work">Read about my recent work <span aria-hidden="true">↓</span></a>
-      </div>
-      <p class="hero-note">Personal blogs · Business websites · Site fixes · Software upgrades · TNG genealogy &amp; CMS · Hosting from $8.99/mo</p>
     </div>
   </section>
 
@@ -121,14 +112,10 @@
         <p style="color: var(--muted); font-size: 1.03rem;">A <strong>content management system (CMS)</strong> lets you publish articles, videos, and new pages without writing code. Similarly, a <strong>database-driven web application</strong>—like a genealogy site built with TNG—lets a site grow from dozens of names to thousands of people and family records automatically.</p>
         <p style="color: var(--muted); font-size: 1.03rem;">Not every site needs that complexity. Watch this short walkthrough on WordPress, CMS platforms, and modern dynamic websites—then I'll help you choose the simplest setup that fits your goals.</p>
         <div class="video-landscape-frame" style="margin-top: 20px; box-shadow: var(--shadow);">
-          <iframe
-            src="https://www.youtube-nocookie.com/embed/qBfG5A5LcXE?rel=0"
-            title="WordPress, CMS and Modern Dynamic Websites — Bruce Whealton"
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen>
-          </iframe>
+          {% include '@bruce_web/components/youtube-embed.html.twig' with {
+            video_id: 'qBfG5A5LcXE',
+            video_title: 'WordPress, CMS and Modern Dynamic Websites — Bruce Whealton',
+          } only %}
         </div>
       </div>
       <div class="choices">
@@ -195,6 +182,8 @@
       <p style="margin-top: 20px;"><a class="button button-outline" href="/articles">Browse all articles &amp; guides →</a></p>
     </div>
   </section>
+
+  {{ page.share }}
 
   <section class="contact-band" aria-labelledby="home-cta-title">
     <div class="container contact-box">

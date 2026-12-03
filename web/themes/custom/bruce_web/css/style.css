@@ -177,7 +177,7 @@ p { margin-top: 0; }
 .button-soft { background: var(--sky-soft); color: var(--ocean-dark); }
 .button-soft:hover { background: var(--sky-mid); color: var(--deep-sea); }
 
-/* Homepage Hero — Top & Centered 16:9 Video */
+/* Homepage hero */
 .hero {
   position: relative;
   overflow: hidden;
@@ -203,74 +203,49 @@ p { margin-top: 0; }
   background: radial-gradient(circle, rgba(56, 189, 248, .16), transparent 68%);
   pointer-events: none;
 }
-.hero-centered {
+.hero-layout {
   position: relative;
-  z-index: 1;
-  max-width: 960px;
-  margin: 0 auto;
-  padding: 28px 0 48px;
-  text-align: center;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 64px);
+  padding: clamp(32px, 5vw, 72px) 0;
 }
+.hero-copy h1 {
+  font-size: clamp(2.3rem, 4.7vw, 4.15rem);
+  line-height: 1.08;
+  margin-bottom: 18px;
+}
+.hero-copy p { color: var(--muted); font-size: clamp(1rem, 1.6vw, 1.2rem); max-width: 36ch; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 24px; }
+.hero-work-link { font-weight: 700; }
 .video-showcase {
   background: var(--white);
   border: 1px solid #bfe0f4;
   border-radius: 24px;
   padding: 18px;
   box-shadow: 0 24px 55px rgba(11, 78, 117, .12);
-  text-align: left;
 }
 .video-top {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  flex-wrap: wrap;
   gap: 10px;
-  padding: 2px 4px 14px;
-  border-bottom: 1px solid #e1f0fa;
+  padding: 0 4px 10px;
 }
-.video-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 13px;
-  border-radius: 999px;
-  background: var(--sky-soft);
-  color: var(--ocean-dark);
-  font-size: .74rem;
-  font-weight: 800;
-  letter-spacing: .04em;
-  text-transform: uppercase;
-}
-.video-badge::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--ocean-bright); }
-.video-duration { font-size: .78rem; font-weight: 700; color: var(--muted); letter-spacing: .03em; }
+.video-label { color: var(--deep-sea); font-weight: 800; }
+.video-duration { color: var(--muted); font-size: .85rem; }
 .video-frame {
-  position: relative;
-  margin-top: 14px;
   border-radius: 16px;
   overflow: hidden;
   aspect-ratio: 16 / 9;
-  background: #0b2e46;
-  box-shadow: inset 0 0 0 1px rgba(11, 46, 70, .12);
+  background: var(--deep-sea);
 }
 .video-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
-.preview-strip {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-  padding: 16px 6px 4px;
-}
-.preview-item { display: flex; gap: 10px; align-items: center; font-size: .88rem; font-weight: 700; color: var(--deep-sea); }
-.preview-check {
-  width: 24px; height: 24px; border-radius: 50%;
-  display: grid; place-items: center;
-  background: var(--sky-soft); color: var(--ocean);
-  flex: 0 0 auto; font-size: .82rem; font-weight: 900;
-}
-.hero-actions {
-  display: flex; flex-wrap: wrap; justify-content: center;
-  gap: 14px; align-items: center; margin-top: 26px;
-}
-.hero-note { margin: 18px 0 0; font-size: .90rem; color: var(--muted); }
+.about-video { max-width: 760px; margin: 32px auto 0; }
+.page-share { padding-block: 24px; }
+.page-share h2 { font-size: 1.125rem; margin-bottom: 12px; }
+.page-share .a2a_kit { display: flex; flex-wrap: wrap; gap: 8px; }
 
 /* Proof Strip */
 .proof-strip { padding: 22px 0; background: var(--sky-soft); border-bottom: 1px solid var(--line); }
@@ -554,7 +529,7 @@ form.contact-form, form.user-login-form {
   .primary-nav ul a { display: inline-block; padding: 7px 10px; font-size: .88rem; background: var(--sky-bg); border-radius: 8px; }
   .primary-nav ul li:last-child a { padding: 8px 14px; }
   .video-showcase { padding: 12px; border-radius: 18px; }
-  .preview-strip, .grid-4, .grid-3, .grid-2, .cms-layout, .contact-box,
+  .hero-layout, .grid-4, .grid-3, .grid-2, .cms-layout, .contact-box,
   .video-text-split, .wp-block-columns.video-text-split { grid-template-columns: 1fr; }
   .wp-block-columns { flex-direction: column; }
   .article-surface { padding: 22px 18px; border-radius: 16px; }

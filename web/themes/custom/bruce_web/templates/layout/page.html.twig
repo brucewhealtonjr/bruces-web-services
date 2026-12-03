@@ -25,9 +25,12 @@
 <main id="main-content" role="main">
   <div class="main-content">
     <div class="container">
-      {{ page.content }}
+      {% block page_content %}
+        {{ page.content }}
+      {% endblock %}
     </div>
   </div>
+  {{ page.share }}
 </main>
 
 <section class="contact-band" aria-labelledby="footer-cta-title">

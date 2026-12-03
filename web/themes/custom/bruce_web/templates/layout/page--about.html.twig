@@ -1,0 +1,14 @@
+{% extends '@bruce_web/layout/page.html.twig' %}
+
+{% block page_content %}
+  {{ parent() }}
+  <section class="about-video" aria-labelledby="about-video-title">
+    <h2 id="about-video-title">Meet Bruce</h2>
+    <div class="video-landscape-frame">
+      {% include '@bruce_web/components/youtube-embed.html.twig' with {
+        video_id: 'MbGjVVL6bd0',
+        video_title: 'Meet Bruce Whealton | Bruce’s Web Services',
+      } only %}
+    </div>
+  </section>
+{% endblock %}

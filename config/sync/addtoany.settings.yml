@@ -1,0 +1,17 @@
+langcode: en
+buttons_size: 32
+additional_html: |
+  <a class="a2a_button_facebook"></a>
+  <a class="a2a_button_linkedin"></a>
+  <a class="a2a_button_bluesky"></a>
+  <a class="a2a_button_email"></a>
+  <a class="a2a_button_copy_link"></a>
+additional_css: ''
+additional_js: ''
+universal_button: default
+custom_universal_button: ''
+universal_button_placement: after
+entities:
+  media: 0
+  node: 0
+  comment: 0

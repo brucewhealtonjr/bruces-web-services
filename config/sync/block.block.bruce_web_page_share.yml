@@ -1,0 +1,39 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - addtoany
+    - system
+  theme:
+    - bruce_web
+id: bruce_web_page_share
+theme: bruce_web
+region: share
+weight: 0
+provider: null
+plugin: addtoany_block
+settings:
+  id: addtoany_block
+  label: 'Share this page'
+  label_display: visible
+  provider: addtoany
+  context_mapping: {  }
+  link_url: ''
+  link_title: ''
+  buttons_size: 32
+  addtoany_html: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: |-
+      <front>
+      /about
+      /articles
+      /articles/*
+      /contact
+      /pricing
+      /projects
+      /projects/*
+      /services
+      /services/*
